@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.env
+.venv
+env.bak/
+venv.bak/
+
+# Data and dataset folders created by the script (IMDB & GloVe)
+.data/
+aclImdb/
+aclImdb_v1.tar.gz
+
+# Saved loss and accuracy plot data
+*_loss.pkl
+*_acc.pkl
+
+# IDE / Editor folders
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# MacOS
+.DS_Store
+
+# Ignore all model weights and saved states
+*.pth
+*.pkl
+
+# HuggingFace standard caches
+.huggingface/
+.cache/
